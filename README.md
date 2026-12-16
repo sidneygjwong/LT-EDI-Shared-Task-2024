@@ -6,7 +6,7 @@
 
 ## Cite
 
-``
+```
 @inproceedings{wong-durward-2024-cantnlp,
     title = "cantnlp@{LT}-{EDI}-2024: Automatic Detection of Anti-{LGBTQ}+ Hate Speech in Under-resourced Languages",
     author = "Wong, Sidney  and
